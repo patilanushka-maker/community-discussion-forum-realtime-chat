@@ -1,0 +1,59 @@
+export const USER_ROLES = Object.freeze({
+  MEMBER: 'MEMBER',
+  MODERATOR: 'MODERATOR',
+  ADMIN: 'ADMIN',
+});
+
+export const USER_STATUSES = Object.freeze({
+  ACTIVE: 'ACTIVE',
+  SUSPENDED: 'SUSPENDED',
+  BANNED: 'BANNED',
+});
+
+export const POST_STATUSES = Object.freeze({
+  DRAFT: 'DRAFT',
+  PUBLISHED: 'PUBLISHED',
+  LOCKED: 'LOCKED',
+  ARCHIVED: 'ARCHIVED',
+  REMOVED: 'REMOVED',
+});
+
+export const COMMENT_STATUSES = Object.freeze({
+  VISIBLE: 'VISIBLE',
+  HIDDEN: 'HIDDEN',
+  REMOVED: 'REMOVED',
+});
+
+export const VOTE_VALUES = Object.freeze({
+  UPVOTE: 1,
+  DOWNVOTE: -1,
+});
+
+export const CHANNEL_MEMBER_ROLES = Object.freeze({
+  MEMBER: 'MEMBER',
+  MODERATOR: 'MODERATOR',
+  OWNER: 'OWNER',
+});
+
+export const NOTIFICATION_TYPES = Object.freeze({
+  POST_COMMENT: 'POST_COMMENT',
+  COMMENT_REPLY: 'COMMENT_REPLY',
+  POST_VOTE: 'POST_VOTE',
+  DIRECT_MESSAGE: 'DIRECT_MESSAGE',
+  CHANNEL_MENTION: 'CHANNEL_MENTION',
+  MODERATION_ACTION: 'MODERATION_ACTION',
+});
+
+export const REPORT_TARGET_TYPES = Object.freeze({
+  POST: 'POST',
+  COMMENT: 'COMMENT',
+  MESSAGE: 'MESSAGE',
+  USER: 'USER',
+});
+
+export const REPORT_STATUSES = Object.freeze({
+  OPEN: 'OPEN',
+  UNDER_REVIEW: 'UNDER_REVIEW',
+  RESOLVED: 'RESOLVED',
+  DISMISSED: 'DISMISSED',
+});
