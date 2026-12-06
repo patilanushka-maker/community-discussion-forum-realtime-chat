@@ -127,22 +127,23 @@ See [`docs/04-data-and-models.md`](./docs/04-data-and-models.md) for the complet
 
 ## Screenshots
 
-Screenshots are linked directly from the [`images/`](./images/) folder. To display your own screenshots on GitHub, save PNG files with the exact names listed below inside the `images/` directory and commit them.
-
 ### Home Page
-![Home Page](./images/home.png)
+![Home Page](./images/P5%20Out%20S1.jpg)
 
-### Forum Listing & Post Detail
-![Forum Listing and Post Detail](./images/forum.png)
+### User Registration
+![User Registration](./images/P5%20Out%20S7.jpg)
+
+### Community Forum Listing
+![Community Forum Listing](./images/P5%20Out%20S2.jpg)
+
+### Saved Posts (Bookmarks)
+![Saved Posts](./images/P5%20Out%20S5.jpg)
 
 ### Real-Time Channel Chat
-![Real-Time Channel Chat](./images/chat-channels.png)
+![Real-Time Channel Chat](./images/P5%20Out%20S3.jpg)
 
 ### Direct Messages
-![Direct Messages](./images/direct-messages.png)
-
-### Mobile Responsive View
-![Mobile Responsive View](./images/mobile-view.png)
+![Direct Messages](./images/P5%20Out%20S4.jpg)
 
 ---
 
